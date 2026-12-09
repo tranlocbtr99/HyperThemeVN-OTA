@@ -1,0 +1,8 @@
+{
+  "versionCode": 100,
+  "versionName": "1.0.0-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.0/HyperThemeVN-v1.0.0.apk",
+  "sha256": "7a82239106205b089f2fb0e3e34a2d04247340022249caf30d70f4b9ee42ecab",
+  "forceUpdate": false,
+  "changelog": "Phiên bản đầu tiên: Đăng nhập/Đăng ký, Kho Theme & Theme Chưa mở khóa, Dùng thử 30 phút và cập nhật OTA."
+}
