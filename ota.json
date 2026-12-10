@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "1.0.5-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.5/HyperThemeVN-v1.0.5.apk",
-  "sha256": "1424c30ca669bc9baf23a548580559525269af23d18bc10fdca528b4b0cd0454",
+  "versionCode": 106,
+  "versionName": "1.0.6-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.6/HyperThemeVN-v1.0.6.apk",
+  "sha256": "3de3a92a6c5e65953e475ec9e51873e807a115202733c678502c6a7fcaf7832a",
   "forceUpdate": false,
-  "changelog": "v1.0.5: Sửa Theme Mặc Định bị về tiếng Anh khi bật Nền tối (đủ 29/29 module nightmode) và kiểm tra OTA tức thì qua GitHub API."
+  "changelog": "v1.0.6: Đồng bộ Kho Theme từ xa qua Cloudflare Worker (/api/catalog) để cập nhật/thêm theme không cần cập nhật app."
 }
