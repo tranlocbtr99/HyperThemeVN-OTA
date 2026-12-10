@@ -1,8 +1,8 @@
 {
-  "versionCode": 101,
-  "versionName": "1.0.1-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.1/HyperThemeVN-v1.0.1.apk",
-  "sha256": "304f047a3a370f8de391ce2535dba2bae8d06c7ca7033a317c4a027d0bbf10d4",
+  "versionCode": 103,
+  "versionName": "1.0.3-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.3/HyperThemeVN-v1.0.3.apk",
+  "sha256": "bcafcf616e25568635bac0be8fdc8be784751eda379cd033fd7a4bb2836617db",
   "forceUpdate": false,
-  "changelog": "Phiên bản v1.0.1: Bất tử khi xóa đa nhiệm, Tab Cài đặt (Gmail/SĐT khôi phục MK), Báo lỗi từng Theme kèm ảnh chụp, Pre-warm Cài đặt 0.2s, 14 theme Việt hóa 100% chuẩn HyperOS 1-4."
+  "changelog": "v1.0.3: Sửa triệt để lỗi sai mã kiểm tra SHA-256 khi tải/cập nhật theme từ Drive và đồng bộ chuẩn ota.json lên HyperThemeVN-OTA."
 }
