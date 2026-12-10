@@ -1,8 +1,8 @@
 {
-  "versionCode": 106,
-  "versionName": "1.0.6-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.6/HyperThemeVN-v1.0.6.apk",
-  "sha256": "3de3a92a6c5e65953e475ec9e51873e807a115202733c678502c6a7fcaf7832a",
+  "versionCode": 107,
+  "versionName": "1.0.7-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.7/HyperThemeVN-v1.0.7.apk",
+  "sha256": "112d9a953c33ab7bc21a81df484370636ed4ed988b3edc8c08c941f6b3b94cb2",
   "forceUpdate": false,
-  "changelog": "v1.0.6: Đồng bộ Kho Theme từ xa qua Cloudflare Worker (/api/catalog) để cập nhật/thêm theme không cần cập nhật app."
+  "changelog": "v1.0.7: Tự động gỡ sạch theme dùng thử khỏi Theme Store khi hết 30 phút (kể cả khi tắt Shizuku)."
 }
