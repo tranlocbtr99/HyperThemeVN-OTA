@@ -4,5 +4,5 @@
   "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.7/HyperThemeVN-v1.0.7.apk",
   "sha256": "112d9a953c33ab7bc21a81df484370636ed4ed988b3edc8c08c941f6b3b94cb2",
   "forceUpdate": false,
-  "changelog": "v1.0.7: Tự động gỡ sạch theme dùng thử khỏi Theme Store khi hết 30 phút (kể cả khi tắt Shizuku)."
+  "changelog": "v1.0.7: Vá bảo mật và tối ưu hiệu năng hệ thống."
 }
