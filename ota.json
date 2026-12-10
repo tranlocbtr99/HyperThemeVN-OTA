@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "1.0.9-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.9/HyperThemeVN-v1.0.9.apk",
-  "sha256": "eaef44438247ab9a46e97eddc7623fdd8a1d2d0e3800320dc94c5689c447dd0b",
+  "versionCode": 110,
+  "versionName": "1.0.10-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.10/HyperThemeVN-v1.0.10.apk",
+  "sha256": "7972496437c10104d708bbffa30542e778f9a1729742208a972320f3289a231a",
   "forceUpdate": true,
-  "changelog": "v1.0.9: Vá lỗi bảo mật nghiêm trọng. Nếu gặp lỗi OTA, vui lòng tải bản mới nhất tại link bio TikTok @loctm99."
+  "changelog": "v1.0.10: Vá lỗi bảo mật nghiêm trọng. Nếu gặp lỗi OTA, vui lòng tải bản mới nhất tại link bio TikTok @loctm99."
 }
