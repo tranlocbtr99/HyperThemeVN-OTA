@@ -1,8 +1,8 @@
 {
-  "versionCode": 107,
-  "versionName": "1.0.7-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.7/HyperThemeVN-v1.0.7.apk",
-  "sha256": "112d9a953c33ab7bc21a81df484370636ed4ed988b3edc8c08c941f6b3b94cb2",
+  "versionCode": 108,
+  "versionName": "1.0.8-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.8/HyperThemeVN-v1.0.8.apk",
+  "sha256": "16425f5b008f9d87901beaf805d5bc1ba805e51b469cc9bbc046842bd7a2b210",
   "forceUpdate": false,
-  "changelog": "v1.0.7: Vá bảo mật và tối ưu hiệu năng hệ thống."
+  "changelog": "v1.0.8: Vá lỗi văng khi cập nhật OTA, yêu cầu quyền cài đặt trước khi tải và tối ưu hiệu năng."
 }
