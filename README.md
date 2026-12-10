@@ -9,8 +9,6 @@
 
 - **Tải trực tiếp APK (`~28 MB`, đã ký chuẩn Release)**:  
   👉 [HyperThemeVN-v1.0.1.apk](https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.1/HyperThemeVN-v1.0.1.apk)
-- **Thư mục kho 14 file `.mtz` Việt hóa 100% (Google Drive)**:  
-  👉 [HyperThemeVN_Themes](https://drive.google.com/drive/folders/1c_GQq9V3_y9bOYg5ZuZOca-i0deP6zlD)
 
 ---
 
