@@ -1,8 +1,8 @@
 {
-  "versionCode": 103,
-  "versionName": "1.0.3-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.3/HyperThemeVN-v1.0.3.apk",
-  "sha256": "bcafcf616e25568635bac0be8fdc8be784751eda379cd033fd7a4bb2836617db",
+  "versionCode": 104,
+  "versionName": "1.0.4-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.4/HyperThemeVN-v1.0.4.apk",
+  "sha256": "01fae37690d3229a54463703c58a02bcd98c6d383de1a9755a93c2f0ed7e256f",
   "forceUpdate": false,
-  "changelog": "v1.0.3: Sửa triệt để lỗi sai mã kiểm tra SHA-256 khi tải/cập nhật theme từ Drive và đồng bộ chuẩn ota.json lên HyperThemeVN-OTA."
+  "changelog": "v1.0.4: Thêm nút SetEdit vi-VN 1 chạm qua Shizuku trong Tab Cài đặt và gia cố chống văng khi bấm Cập nhật OTA."
 }
