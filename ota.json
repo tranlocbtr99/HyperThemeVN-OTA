@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "1.0.13-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.13/HyperThemeVN-v1.0.13.apk",
-  "sha256": "8e41d89bdf8acf62b052edc32a2f05c815b995ac68815c78324b18b4c2dc49de",
+  "versionCode": 115,
+  "versionName": "1.0.15-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.15/HyperThemeVN-v1.0.15.apk",
+  "sha256": "dd1edbc3fab605fcf9f8a2972afd3eb8155e0e03449df431c6848474ae528c5f",
   "forceUpdate": false,
-  "changelog": "v1.0.13: Ưu đãi Lễ 12/12 — giảm giá còn 39k/theme và 119k VIP vĩnh viễn! Hỗ trợ cập nhật giá trực tiếp từ máy chủ. Nếu gặp lỗi OTA, vui lòng tải bản mới nhất tại link bio TikTok @loctm99."
+  "changelog": "Nâng cấp tương thích điện thoại"
 }
