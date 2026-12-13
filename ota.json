@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "1.0.15-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.15/HyperThemeVN-v1.0.15.apk",
-  "sha256": "dd1edbc3fab605fcf9f8a2972afd3eb8155e0e03449df431c6848474ae528c5f",
+  "versionCode": 116,
+  "versionName": "1.0.16-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.16/HyperThemeVN-v1.0.16.apk",
+  "sha256": "16ca68a167c777096b210cf5404225bdb169dbdcbd4d484cd5856269134eb6b1",
   "forceUpdate": false,
-  "changelog": "Nâng cấp tương thích điện thoại"
+  "changelog": "Tối ưu app, tối ưu tương thích"
 }
