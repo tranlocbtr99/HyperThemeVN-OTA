@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "1.0.18-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.18/HyperThemeVN-v1.0.18.apk",
-  "sha256": "e9959a2f649f6558f86fed282cb06df6297a77d93a5564045dc68fe2e1d8ec84",
+  "versionCode": 119,
+  "versionName": "1.0.19-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.19/HyperThemeVN-v1.0.19.apk",
+  "sha256": "fa09f6a526035eaf163e3d89a93beda27ec0922e637be0cd86eea125e45829de",
   "forceUpdate": false,
-  "changelog": "Bổ sung chức năng log báo lỗi, chống reset theme"
+  "changelog": "Tối ưu app chống reset theme. Vui lòng cấp lại Shizuku để áp dụng. Mọi lỗi phát sinh có thể báo lỗi trực tiếp trên app hoặc TikTok NPT loctm99. Chúc một ngày tốt lành."
 }
