@@ -1,8 +1,8 @@
 {
-  "versionCode": 201,
-  "versionName": "2.0.1-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v2.0.1/HyperThemeVN-v2.0.1.apk",
-  "sha256": "35a846855f1594eb5b11788182a826fd1ac18de0f2da3a89d0665901d4605e46",
+  "versionCode": 202,
+  "versionName": "2.0.2-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v2.0.2/HyperThemeVN-v2.0.2.apk",
+  "sha256": "a380bd749b9b706e6efa5e0a2cea4389eeb15eb156a8e172383d4b79e175a9f8",
   "forceUpdate": false,
-  "changelog": "Phiên bản 2.0.1: Hoàn thiện Việt hoá toàn diện cho Màn hình khoá, màn hình luôn bật (AOD) và phần tuỳ chỉnh theme, tự căn chỉnh chữ vừa khung đẹp mắt hơn."
+  "changelog": "Phiên bản 2.0.2: Vá lỗi thanh toán, vá lỗi cài đặt trên một số thiết bị Xiaomi."
 }
