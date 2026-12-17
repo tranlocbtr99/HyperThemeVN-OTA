@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "1.0.20-HyperOS",
-  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v1.0.20/HyperThemeVN-v1.0.20.apk",
-  "sha256": "25c1eb1cc8636b72444699bd135972872c5c12e175da71dc4d6b8515f3d04536",
+  "versionCode": 200,
+  "versionName": "2.0.0-HyperOS",
+  "apkUrl": "https://github.com/tranlocbtr99/HyperThemeVN-OTA/releases/download/v2.0.0/HyperThemeVN-v2.0.0.apk",
+  "sha256": "e60585d5ecbe559b2ab062d82b4c72d4c0462d516f876b7d73b28f3c2d23a5b0",
   "forceUpdate": false,
-  "changelog": "Nâng cấp cơ chế chống reset theme (tiến trình :guard riêng biệt, sửa RECEIVER_EXPORTED chặn CHECK_TIME_UP, chống đóng băng Greezer/NetPolicy). Vui lòng cấp lại Shizuku để áp dụng. Mọi lỗi phát sinh có thể báo lỗi trực tiếp trên app hoặc TikTok NPT loctm99."
+  "changelog": "Phiên bản 2.0.0: Giao diện mới gọn đẹp hơn, bổ sung kho theme phong phú có phân loại, hỗ trợ tự Việt hóa theme yêu thích và cải thiện độ ổn định. Mọi góp ý hoặc báo lỗi xin gửi trực tiếp trên app hoặc TikTok @loctm99."
 }
